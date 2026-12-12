@@ -1,0 +1,7 @@
+# Keep the public repository limited to the static page and Pages workflow.
+*
+!.gitignore
+!index.html
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
