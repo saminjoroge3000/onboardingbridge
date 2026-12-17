@@ -28,16 +28,26 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-
-          source = Path("index.html").read_text(encoding="utf-8")
-          marker = '<html lang="en">'
-          if source.count(marker) != 1:
-              raise SystemExit("Expected one <html lang=\"en\"> marker in index.html")
-          output = source.replace(marker, '<html lang="en" data-static-only="true">', 1)
+          import shutil
 
           site = Path("_site")
           site.mkdir(exist_ok=True)
-          (site / "index.html").write_text(output, encoding="utf-8")
+
+          source = Path("index.html").read_text(encoding="utf-8")
+          if 'data-static-only="true"' not in source:
+              marker = '<html lang="en">'
+              if source.count(marker) != 1:
+                  raise SystemExit("Expected one <html lang=\"en\"> marker in index.html")
+              source = source.replace(marker, '<html lang="en" data-static-only="true">', 1)
+          (site / "index.html").write_text(source, encoding="utf-8")
+
+          for name in ("site.css", "site.js", "security-check.js", "payments.js", "three.module.min.js"):
+              shutil.copy2(name, site / name)
+
+          for name in ("assets", "config"):
+              p = Path(name)
+              if p.exists():
+                  shutil.copytree(p, site / name, dirs_exist_ok=True)
           PY
 
       - name: Configure GitHub Pages
