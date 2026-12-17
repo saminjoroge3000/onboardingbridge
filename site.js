@@ -161,54 +161,54 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  /* ---------- demonstration concepts ---------- */
+  /* ---------- in-house demonstration projects ---------- */
   const DEMOS = {
     restaurant: {
-      title: "Restaurant website concept",
-      desc: "A warm, appetite-led concept for an independent restaurant. The structure puts the menu, the story and a reservation action in front of the visitor immediately.",
-      points: ["Menu-first layout with clear food photography areas", "Reservation and WhatsApp actions above the fold", "Mobile layout designed for people searching nearby"],
+      title: "Saffron & Smoke — restaurant website demo",
+      desc: "An original OnboardBridge demo website, designed and built in-house for a fictional Nairobi restaurant. A warm, menu-led layout brings the atmosphere, opening details and table-booking action together.",
+      points: ["Restaurant identity, menu highlights and visit details", "Clear table-booking action throughout the page", "Responsive layout designed for local discovery"],
       service: "Website development"
     },
     cleaning: {
-      title: "Cleaning company website concept",
-      desc: "A trust-led service website for a local cleaning business. It explains the offer in plain language and makes requesting a quote the obvious next step.",
-      points: ["Service packages with simple pricing guidance", "Instant quote form with service and location fields", "Reassurance blocks for insurance and staff checks"],
+      title: "Brightline Clean — service website demo",
+      desc: "An original OnboardBridge demo website for a fictional cleaning team. It turns a service offer into a clear, reassuring experience with a direct route to a quote.",
+      points: ["Distinct home, office and deep-clean service routes", "Prominent quote request and contact action", "Trust-focused content structure for a local service"],
       service: "Website development"
     },
     consultant: {
-      title: "Consultant portfolio concept",
-      desc: "An editorial portfolio for an independent consultant. The layout uses restraint and strong typography to signal expertise rather than decoration.",
-      points: ["Clear positioning statement and specialisms", "Case-study structure with problem, approach and outcome", "Direct enquiry path with a booking link"],
+      title: "M. Achieng — consultant portfolio demo",
+      desc: "An original OnboardBridge portfolio demo for a fictional independent strategy consultant. Editorial typography and focused messaging make the expertise and next step easy to understand.",
+      points: ["Clear positioning and specialisms above the fold", "Editorial layout for approach and work highlights", "Direct enquiry path with a strong call to action"],
       service: "Website development"
     },
     shop: {
-      title: "Small business catalogue concept",
-      desc: "A compact catalogue concept for a supplier that sells through conversation rather than a full checkout. Products are easy to scan and enquiries are immediate.",
-      points: ["Product grid with category filtering", "WhatsApp order buttons on every product", "Simple back-office update process"],
+      title: "Kito Supplies — catalogue website demo",
+      desc: "An original OnboardBridge demo website for a fictional small-business supplier. It presents a considered product range with a lightweight path from browsing to an enquiry.",
+      points: ["Product categories and scannable catalogue cards", "Product details designed for simple enquiries", "Responsive storefront without an unnecessary checkout"],
       service: "Website development"
     },
     dashboard: {
-      title: "Excel sales dashboard concept",
-      desc: "A demonstration of how raw sales data can become a clear monthly view. The dashboard focuses on the numbers a small owner actually acts on.",
-      points: ["Revenue, costs and margin summary tiles", "Monthly trend and top-service breakdown", "Automatic refresh from a clean data sheet"],
+      title: "Sales overview — dashboard demo",
+      desc: "An original OnboardBridge dashboard demo showing how sample sales data can become a useful monthly business view. All figures shown are illustrative, not client results.",
+      points: ["Revenue, order volume and average sale indicators", "Six-month trend view with clear labels", "At-a-glance summaries for practical decisions"],
       service: "Excel and data dashboards"
     },
     crm: {
-      title: "CRM customer management concept",
-      desc: "A customer pipeline concept for a small sales team. Every lead has an owner, a stage and a next action, so follow-ups stop getting lost.",
-      points: ["Lead stages from new enquiry to won", "Follow-up dates and activity history", "Simple weekly pipeline report"],
+      title: "Pipeline — CRM demo",
+      desc: "An original OnboardBridge CRM demo using fictional contacts and companies. It shows how a small team can see pipeline stages and keep the next action visible.",
+      points: ["Lead stages from new enquiry to proposal", "Next actions and follow-up timing", "Pipeline summary for a quick team review"],
       service: "CRM setup and management"
     },
     leads: {
-      title: "Lead generation spreadsheet concept",
-      desc: "A research deliverable concept showing how prospects can be organised for useful outreach instead of handed over as an unverified list.",
-      points: ["Company, contact and qualification columns", "Source links and verification notes", "Priority flags for the first outreach wave"],
+      title: "Prospect research — lead generation demo",
+      desc: "An original OnboardBridge research-sheet demo populated with fictional sample businesses and contact details. It illustrates how source checks and fit notes can make a prospect list more useful.",
+      points: ["Company, contact and qualification fields", "Source references alongside each record", "Review flags to support responsible outreach"],
       service: "Lead generation and prospect research"
     },
     automation: {
-      title: "Business automation concept",
-      desc: "A simple workflow concept: an enquiry form writes to a sheet, alerts the right person and creates a follow-up task — removing repeated manual steps.",
-      points: ["Form-to-sheet hand-off with validation", "Instant internal notification", "Follow-up task created automatically"],
+      title: "New enquiry workflow — automation demo",
+      desc: "An original OnboardBridge workflow demo illustrating how an enquiry can be added to a lead tracker, notify a team and create a follow-up task. The screen depicts a sample workflow, not a live integration.",
+      points: ["Form-to-tracker hand-off", "Immediate internal notification", "Follow-up task scheduled for the next business day"],
       service: "Business automation"
     }
   };
