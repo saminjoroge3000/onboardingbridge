@@ -370,7 +370,7 @@
 
   let THREE;
   try {
-    THREE = await import("/assets/vendor/three.module.min.js");
+    THREE = await import("/three.module.min.js");
   } catch (err) {
     return; // quiet fallback: the CSS orb stays visible
   }
